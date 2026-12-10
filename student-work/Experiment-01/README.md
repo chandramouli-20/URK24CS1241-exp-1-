@@ -14,7 +14,7 @@ To perform basic Git operations.
 
 \## Student Details
 
-Name: Your Name
+Name: CHANDRA MOULI
 
 Register Number: URK24CS1241
 
